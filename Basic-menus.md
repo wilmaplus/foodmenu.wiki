@@ -82,3 +82,6 @@ Menu JSON Format is identical for all menu responses in Food Menu API. Example:
     ]
 }
 ```
+<hr>
+
+If you're looking for error responses, check [Common Responses page.](https://github.com/wilmaplus/foodmenu/wiki/Common-Responses).
