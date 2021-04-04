@@ -54,4 +54,4 @@ Following request will return same response as basic menu's response. Take a loo
 This should be enough to get restaurants list, and the restaurant menu. Currently API does not support anything else, but we're planning to expand its capabilities in future.
 <hr>
 
-If you're looking for error responses, check [Common Responses page.](https://github.com/wilmaplus/foodmenu/wiki/Common-Responses).
+If you're looking for error responses, check [Common Responses page.](https://github.com/wilmaplus/foodmenu/wiki/Common-Responses)
