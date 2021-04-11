@@ -9,6 +9,7 @@ Supported providers:
 - `steiner`
 - `pyhtaa`
 - `kastelli`
+- `ael`
 - `loviisa/paivakoti`
 
 Menu JSON Format is identical for all menu responses in Food Menu API. Example:
