@@ -7,6 +7,12 @@ Supported providers:
 - `asikkala`
 - `syk`
 - `steiner`
+- `krtpl`
+- `tyk`
+- `phyk`
+- `looki` (different URL, check wiki for details)
+- `poytyaps`
+- `kauhajoki`
 - `pyhtaa`
 - `kastelli`
 - `ael`
