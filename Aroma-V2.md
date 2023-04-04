@@ -1,6 +1,6 @@
 Aroma V2 has a slightly different API URLs.
 
-You would firstly need menu URL, for example: [https://aromimenu.cgisaas.fi/TampereAromieMenus/FI/Default/Tampere/JARVENSIPK/Default.aspx](https://aromimenu.cgisaas.fi/TampereAromieMenus/FI/Default/Tampere/JARVENSIPK/Default.aspx).
+You need menu URL, for example: [https://aromimenu.cgisaas.fi/TampereAromieMenus/FI/Default/Tampere/JARVENSIPK/Default.aspx](https://aromimenu.cgisaas.fi/TampereAromieMenus/FI/Default/Tampere/JARVENSIPK/Default.aspx).
 
 This link would not work out of the box, so it has to be slightly changed. Cut off the `/Default.aspx` from the suffix.
 Like this:
