@@ -1,0 +1,1 @@
+Same API as AromaV2, just use menu URL [aromiv2://matilda](aromiv2://matilda)
